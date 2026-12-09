@@ -1,0 +1,17 @@
+/graft/
+/.ignore
+/context/
+/docs/
+/reports/
+/research_notes/
+/SubscriptionService/SubscriptionService.http
+
+.vs/
+bin/
+obj/
+TestResults/
+StrykerOutput/
+*.user
+*.db
+*.db-shm
+*.db-wal
